@@ -201,7 +201,6 @@
             border-radius: 5px;
         }
 
-        /* About Section */
         .about-content {
             display: flex;
             align-items: center;
@@ -254,7 +253,7 @@
             color: var(--first-color);
         }
 
-        /* Experience and Projects Sections */
+       
         .timeline {
             position: relative;
             max-width: 1000px;
@@ -339,7 +338,6 @@
             color: var(--text-color);
         }
 
-        /* Contact Section */
         #contact {
             background-color: var(--secondary-color);
         }
