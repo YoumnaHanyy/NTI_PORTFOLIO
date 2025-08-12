@@ -3,9 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
 </head>
 <body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">Youmna Hany Ibrahim</a>
+            <div class="navbar-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+\
+    <section id="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Hello, I'm <span class="highlight">Youmna Hany Ibrahim</span></h1>
+                <p>Junior Software Engineering Student</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Get in touch</a>
+                    <a href="https://github.com/YoumnaHanyy" class="btn outline" target="_blank">My GitHub</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="pngtree-women-cartoon-avatar-in-flat-style-png-image_6110776.png" alt="Youmna Hany Ibrahim">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a Junior Software Engineering student at Misr International University with strong full-stack development skills. I'm proficient in HTML, CSS, JavaScript, and React, and experienced in backend technologies like PHP, Java, and C++. I've also worked with Docker, cloud services, and Git for version control. With a background in graphic design, I create user-friendly and visually appealing applications. I'm passionate about building robust, scalable software and continuously improving my technical skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="experience" class="section">
+        <h2 class="section-title">Experience</h2>
+        <div class="container">
+            <div class="timeline">
+             
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Software Developer Intern - NTI</h3>
+                        <p class="date">August 2025 - Present</p>
+                        <p>Completed an advanced Full Stack Development program covering PHP, Laravel, React.js, Node.js, Express, and database systems. Built and deployed scalable, secure web applications implementing RESTful APIs and responsive UI/UX.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Software Engineer Intern - EGPC</h3>
+                        <p class="date">July 2025</p>
+                        <p>Worked extensively with Oracle Database and PL/SQL to design schemas, write advanced queries, and develop automated workflows. Optimized database performance through indexing, query tuning, and execution plan analysis.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>IT Intern - QNB Alahli</h3>
+                        <p class="date">August 2024 - September 2024</p>
+                        <p>Contributed to software development projects, including architecture design, coding, debugging, and maintenance. Supported database management and DevOps automation to enhance performance, security, and operational efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="container">
+            <div class="timeline">
+              
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Recipe Recommendation Website</h3>
+                        <p class="date">June 2024</p>
+                        <p>Developed a comprehensive recipe recommendation website featuring user authentication and personalized meal planning capabilities with MongoDB for data storage.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>To Do List Web Application</h3>
+                        <p class="date">November 2024</p>
+                        <p>A user-friendly tool designed to help individuals organize tasks, manage time, and boost productivity. Developed as a responsive web app with cloud synchronization.</p>
+                    </div>
+                </div>
+               
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>Real Estate Website</h3>
+                        <p class="date">March 2025 - June 2025</p>
+                        <p>Developed a Real Estate web application using PHP and XAMPP to create a dynamic and user-friendly platform for managing property listings.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>Code Review Platform</h3>
+                        <p class="date">February 2025 - June 2025</p>
+                        <p>Built a Code Review Platform using Spring Boot, microservices architecture, AOP, and cloud technologies to support collaborative and efficient code reviews.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="container">
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="icon">💻</div>
+                    <h4>Languages</h4>
+                    <p>C++, Java, C, HTML/CSS, JavaScript, SQL, Php, Python</p>
+                </div>
+                <div class="skill-card">
+                    <div class="icon">🛠️</div>
+                    <h4>Developer Tools</h4>
+                    <p>VS Code, Visual Studio, QT creator, Figma, Xampp, Git, Jira</p>
+                </div>
+                <div class="skill-card">
+                    <div class="icon">🚀</div>
+                    <h4>Technologies/Frameworks</h4>
+                    <p>GitHub, React.js, Node.js, Spring Boot, Laravel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Get in touch</h2>
+        <div class="container contact-content">
+            <form class="contact-form">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+            <a href="https://www.linkedin.com/in/youmna-hany-26695a274/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/YoumnaHanyy" target="_blank">GitHub</a>
+        </div>
+            <p>&copy; 2025 Youmna Hany Ibrahim. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
